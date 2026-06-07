@@ -1,0 +1,938 @@
+{
+  "project": "agile-robots-gripper-project",
+  "generated": "2026-06-06T17:14:06Z",
+  "file_count": 186,
+  "total_size_bytes": 39936021,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size_bytes": 1068,
+      "sha256": "9a7c606e1627ecaef5bffc73b1550545579720c61e6dea9d9ae6e000b327b888"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7491,
+      "sha256": "4c3a15b08eb8f95eb225da3756db1254f7592e93899831a13b971f18500c27e1"
+    },
+    {
+      "path": "app_text/cover_letter_sample.txt",
+      "size_bytes": 1792,
+      "sha256": "da9fe95ce919c884cbff267f6aff18a2b7153fe4cce85cbd2e836c23a618b8ee"
+    },
+    {
+      "path": "app_text/favorite_topic_paragraph.txt",
+      "size_bytes": 1244,
+      "sha256": "874a524353cb25c623271cda49d3d405518383601ad6306b9fae33ee2330a5b5"
+    },
+    {
+      "path": "app_text/short_pitch.txt",
+      "size_bytes": 711,
+      "sha256": "df8f330926a6107af66138daa7ac401f30fb4c0784e94b32bd9630552b0584bc"
+    },
+    {
+      "path": "build_cad.py",
+      "size_bytes": 6582,
+      "sha256": "202f8b7d5833efd475f141e9f94f0a44ab975b7f2d70e4409c46b9a6f17ba3d5"
+    },
+    {
+      "path": "build_cad_visuals.py",
+      "size_bytes": 5413,
+      "sha256": "955489789dbf8d7d65f19d76d58c2e9e2de00f158a3d26f77f7ad30b91c5cf93"
+    },
+    {
+      "path": "build_mujoco.py",
+      "size_bytes": 11902,
+      "sha256": "59538ec2806b7840212b9c481c437f3fcaf57082aac34b898fdd815572e86490"
+    },
+    {
+      "path": "build_textures.py",
+      "size_bytes": 1135,
+      "sha256": "4c5fb9dbefa24195776c7a41da83a54d1474718e1aa97ccf942709230e3f8edf"
+    },
+    {
+      "path": "cad/assemblies/gripper_assembly.step",
+      "size_bytes": 176968,
+      "sha256": "0c5cc929bf55738e33b55e0bbe3784af297527c36efdc785f218275e406a796c"
+    },
+    {
+      "path": "cad/assemblies/gripper_assembly.stl",
+      "size_bytes": 454284,
+      "sha256": "44dc193dc8fa93a92ff22ec0681b68ea716727ae44fa01874de61a7e7a3966ba"
+    },
+    {
+      "path": "cad/cad_metadata.json",
+      "size_bytes": 2759,
+      "sha256": "50c45ec9031fac994c50a47c1a0fbe6bfc17c0a0721ed9d863838573546306cd"
+    },
+    {
+      "path": "cad/drawings/assembly_drawing.pdf",
+      "size_bytes": 221930,
+      "sha256": "cb3be98e349fecb46ed9ca79599c217289357b79c0f7dff7f415bc2d24631ee5"
+    },
+    {
+      "path": "cad/drawings/distal_phalanx_drawing.pdf",
+      "size_bytes": 57547,
+      "sha256": "95c2fcb1f3fdc81f18af88aa4de0cefa0e71a8134a8e8f64e563b2be27a0a174"
+    },
+    {
+      "path": "cad/drawings/fingertip_pad_drawing.pdf",
+      "size_bytes": 41356,
+      "sha256": "18d5ecd72c717bc4bb749adf1ba75c833c002652bf0957c952525e7497d68b7d"
+    },
+    {
+      "path": "cad/drawings/palm_base_drawing.pdf",
+      "size_bytes": 71515,
+      "sha256": "55c9df689ec76735b195d0072d92b7774104f87391e61a60368fa47fef624003"
+    },
+    {
+      "path": "cad/drawings/proximal_phalanx_drawing.pdf",
+      "size_bytes": 72559,
+      "sha256": "f9405060e87ee5ab8a9ad5b9e0eee8a7d135ebb87877a4161a1b9bddcba787a6"
+    },
+    {
+      "path": "cad/drawings/servo_bracket_drawing.pdf",
+      "size_bytes": 25446,
+      "sha256": "f612c939a8eefa3a5512e35cbdac26bb29ffaeab2bf9f3a408d91c14b2e8e514"
+    },
+    {
+      "path": "cad/parts/distal_phalanx.step",
+      "size_bytes": 51789,
+      "sha256": "c03c7ccdf762b0eef588c1defb94c79d6cb8e905feac9d4fc9891acb003aafe6"
+    },
+    {
+      "path": "cad/parts/distal_phalanx.stl",
+      "size_bytes": 52484,
+      "sha256": "e094f1160228093a67bfc1d5be26fa2ca7a7f8ad6d5e21ed566b8658d1ec272c"
+    },
+    {
+      "path": "cad/parts/fingertip_pad.step",
+      "size_bytes": 31733,
+      "sha256": "58a7eb30b589bde464b14552d6a296c975e8eb8b78b79ba59b8ca0a71378792c"
+    },
+    {
+      "path": "cad/parts/fingertip_pad.stl",
+      "size_bytes": 26284,
+      "sha256": "19d0463e6280286f394d3b657293e9156faa7296f29b59cbeba5a2ddc54f325c"
+    },
+    {
+      "path": "cad/parts/palm_base.step",
+      "size_bytes": 75646,
+      "sha256": "5a9a4571e18110cc766ab1815bcb541dc58d085c6984dd63fe94fe25dbb32fe9"
+    },
+    {
+      "path": "cad/parts/palm_base.stl",
+      "size_bytes": 66084,
+      "sha256": "cb541d89ba3dbe3b724056ae7318117e6dd3100ff5ecfb79ef0c8c02f931d664"
+    },
+    {
+      "path": "cad/parts/proximal_phalanx.step",
+      "size_bytes": 41283,
+      "sha256": "d1c565ee8232f79ca7b74496a0bb15a910dca0178f5c8540c5e09b1b6e9a78de"
+    },
+    {
+      "path": "cad/parts/proximal_phalanx.stl",
+      "size_bytes": 77084,
+      "sha256": "84ee0810ddeb08d9565fd41a651055672f05fdaf6192fe8e42752932e1d948ac"
+    },
+    {
+      "path": "cad/parts/servo_bracket.step",
+      "size_bytes": 32703,
+      "sha256": "7b920669b0974a661e766b3dd43e7160da2a8b33c57b3762f0d33a15b4f54ffa"
+    },
+    {
+      "path": "cad/parts/servo_bracket.stl",
+      "size_bytes": 1284,
+      "sha256": "d8e23008697c98a05ac4d9049321b1b5c400777519b1ee3bdaa01f615c98fc8a"
+    },
+    {
+      "path": "cad/renders/assembly_iso.png",
+      "size_bytes": 61487,
+      "sha256": "951180f3039dac60f7e4884bc50d40f37a90819bb17f6ec8782165af4d746921"
+    },
+    {
+      "path": "cad/renders/distal_phalanx_iso.png",
+      "size_bytes": 44647,
+      "sha256": "3d2d0f2caa426d90daa4b1fd43c3024750b2ca86d6ddb9be27a4ee9081b2a123"
+    },
+    {
+      "path": "cad/renders/fingertip_pad_iso.png",
+      "size_bytes": 33162,
+      "sha256": "521141b75108d29ab605ea029cb612ec237372d611e6555e382021a2cdd745fa"
+    },
+    {
+      "path": "cad/renders/palm_base_iso.png",
+      "size_bytes": 41626,
+      "sha256": "f0166b40bc7920d839743ed8b3e8f5c532289a0482698939a58373d7c4fa85f0"
+    },
+    {
+      "path": "cad/renders/proximal_phalanx_iso.png",
+      "size_bytes": 49664,
+      "sha256": "0080686e1579c7094a55da37f940f12e7889ad9f03a408afbfe136b00f3236a2"
+    },
+    {
+      "path": "cad/renders/servo_bracket_iso.png",
+      "size_bytes": 24760,
+      "sha256": "8c1b9276827d2a2cf05016498982eef0e64b1469630b15fde246ef277bb4c71c"
+    },
+    {
+      "path": "control/hardware_controller/arduino/motor_control.ino",
+      "size_bytes": 5724,
+      "sha256": "10f84ba5303745d23aead38c97ae104f14c7fa32ea2cdbc6e0e18f18584535e2"
+    },
+    {
+      "path": "control/hardware_controller/raspberry_pi_node.py",
+      "size_bytes": 9496,
+      "sha256": "e53e1cf7cc6ccd1443465d8e26870c05312b9fe5a9c4c9477a942c02a5c8b29a"
+    },
+    {
+      "path": "control/sim_controller.py",
+      "size_bytes": 5748,
+      "sha256": "c5b858db097d5beb917890315a0b94cc5056c4b9f81e8063e2b64824cb5553bc"
+    },
+    {
+      "path": "control/tests/.pytest_cache/.gitignore",
+      "size_bytes": 37,
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+    },
+    {
+      "path": "control/tests/.pytest_cache/CACHEDIR.TAG",
+      "size_bytes": 191,
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+    },
+    {
+      "path": "control/tests/.pytest_cache/README.md",
+      "size_bytes": 302,
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+    },
+    {
+      "path": "control/tests/.pytest_cache/v/cache/nodeids",
+      "size_bytes": 449,
+      "sha256": "4ad6ab143edb59daf61c1a3f235b569598d38e5c21c3e0907c74764957eae131"
+    },
+    {
+      "path": "control/tests/test_controller.py",
+      "size_bytes": 5596,
+      "sha256": "01fb0ffddd61f744147be8acc50403317d4cc9c5c02a884d290c28246177d344"
+    },
+    {
+      "path": "demo_assets/demo.gif",
+      "size_bytes": 3810682,
+      "sha256": "4efa5844ce173512ecee95f8be35513ed32000f7a2c6554c729dd15239728c90"
+    },
+    {
+      "path": "demo_assets/demo.mp4",
+      "size_bytes": 609128,
+      "sha256": "8a9242715b8f5887a98bb08b5bf01a3176f849269c0c7884611532cbaed06b5c"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0000.png",
+      "size_bytes": 172132,
+      "sha256": "247be50d4c96a304c59048d9a46f379334c4d51c574584d6aaf3d6e2a6994adc"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0001.png",
+      "size_bytes": 173181,
+      "sha256": "26445add3e156680e1879240b22b0855d96e0d02d5c3f7aa43b89f83ebac5c58"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0002.png",
+      "size_bytes": 173596,
+      "sha256": "b9ac1dd81f6f81990dbb74f0e16e5dbc91e96e531d74ae6ef86af6a93c9f7c0d"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0003.png",
+      "size_bytes": 173515,
+      "sha256": "8eb05ffc6a68b46262e8c683c767cfe155e0a49be0ea772ce211b0ff231031de"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0004.png",
+      "size_bytes": 173698,
+      "sha256": "cc41726ed201aabf1d9aa28ce11ed50fbefab9819760018b6105bd1c0985a331"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0005.png",
+      "size_bytes": 173992,
+      "sha256": "e4a0f234355311f7dad9f3644e4b1b2990d913ea9ebdfd223bac1814a4e57b18"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0006.png",
+      "size_bytes": 174621,
+      "sha256": "147d681a373298670d4e9d86072e792d29bd5de996a7dbd23ea03726a12d8b24"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0007.png",
+      "size_bytes": 173594,
+      "sha256": "a81cd381c80e60be4c38f533c56143436a1025aca123b15c2812ba6a306e7957"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0008.png",
+      "size_bytes": 173141,
+      "sha256": "4b583dcedeab2db70fa13d6e2258a60dfdbf4b6f03d36fca19b3c90db49a1f6f"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0009.png",
+      "size_bytes": 173575,
+      "sha256": "e4f6b7c13603dd2f75b120c5141ba695b149b95ec63f9c8c48467f27f50258bb"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0010.png",
+      "size_bytes": 173914,
+      "sha256": "ebe0690b28d58b00387a475d7b03e899ad343a9ac6789a4b577120574a8fbf45"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0011.png",
+      "size_bytes": 173698,
+      "sha256": "9f1226c475876e4b0b437c502f38f9518f5798c4763a8b97f46a65a86290be33"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0012.png",
+      "size_bytes": 173826,
+      "sha256": "7e2cffbc8255b93841e1332cc13f5987f2ab4536fc6b7ad46629b07ea267c3d5"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0013.png",
+      "size_bytes": 174096,
+      "sha256": "011f7dc96170754ad006f657a2260a5e0e70569c49238895d124826d41930d9d"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0014.png",
+      "size_bytes": 174641,
+      "sha256": "4b2726bf3a413ab20139feaa6cb67556b7ecff53016074caf498c3f43b032a81"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0015.png",
+      "size_bytes": 174463,
+      "sha256": "914d019d2579a86a330d7d88d325b73934846e59ac0052f462cb14a8ab5fc5ae"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0016.png",
+      "size_bytes": 174591,
+      "sha256": "0c0ed1af216a1a676f00eb71d1baf72cae4ce7c5a3138675713c5a57ac6883c3"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0017.png",
+      "size_bytes": 174499,
+      "sha256": "7b8b6ec6e03f4822524d8d81219b2c422e2da7a0956b055ef3e297058b044e8d"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0018.png",
+      "size_bytes": 174508,
+      "sha256": "33f459f66e21b244c21316114fad4df5514d80f3a8cd824fb97db92afe3c9149"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0019.png",
+      "size_bytes": 174727,
+      "sha256": "f7430baecb19e9971d79c969adcc692a3b05e0a20f0da880c8c3e337d63b264f"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0020.png",
+      "size_bytes": 174727,
+      "sha256": "76e88fd3f8e8484862d32c36cc8887213e25b33211eba212b3af184c4fa90d80"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0021.png",
+      "size_bytes": 174753,
+      "sha256": "e4d0542d801d56455c8579211563204214ee06fa9999b3c3dc10c515c6ee600a"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0022.png",
+      "size_bytes": 174717,
+      "sha256": "98ea209c4e8c208bc2da0069fc454e180193a4988eb7f17ef1dd3d8a2f288143"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0023.png",
+      "size_bytes": 174718,
+      "sha256": "18ad6e8026330a31f4178f744a0a854d15c4b0382902e91b042ca026e49a3422"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0024.png",
+      "size_bytes": 174650,
+      "sha256": "9bd455b1bf99b1facab61a960120981393551de7c80c76cd73a425245d52764b"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0025.png",
+      "size_bytes": 174601,
+      "sha256": "60a94593cbfabaeb05b8d464207db7e6ad1209ff796d7cae6530b0ef5f899c7b"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0026.png",
+      "size_bytes": 174605,
+      "sha256": "cedfff298fa025093f9c6c7bf94b52948f7af091bba08333b8f65486441455ee"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0027.png",
+      "size_bytes": 174663,
+      "sha256": "33546dd9b014eea9f06b35f6614c079171f7b57dec79d24a1ac38e99c5638425"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0028.png",
+      "size_bytes": 174811,
+      "sha256": "5ef454ee29046de0cd27605e8ead38ca7fbf542fa87a210ba671c62e7abcd78c"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0029.png",
+      "size_bytes": 174895,
+      "sha256": "06cf76098ba0fe07f6ec61cb39a39e9589152fe458e7b73e27db3019495a872a"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0030.png",
+      "size_bytes": 174974,
+      "sha256": "d10c3b1f6c3bc2e34a1a2aaef6ba2c3f7be504ccc16a4cd8a0498a43fc674239"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0031.png",
+      "size_bytes": 174703,
+      "sha256": "5262f404e6900b9d2872d0b8b7b763c2cf8d331039a9541a09495ae7476920b6"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0032.png",
+      "size_bytes": 174763,
+      "sha256": "ebc3119149b7fffa32c880dd82731e5c9f7752e5868f057462af0ba186d6e7e7"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0033.png",
+      "size_bytes": 174857,
+      "sha256": "c8ec8fc562cde61ca491546a1040408c69d5c3174a1e0c7ea0f8a98a9efeb2ea"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0034.png",
+      "size_bytes": 174824,
+      "sha256": "f50e5f298d54069f1054bd66e679ddd3ab15c1632dc3bfdb90eedf5bed577c36"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0035.png",
+      "size_bytes": 174493,
+      "sha256": "11efc3bb6a4293833b1c2cb63d9a5498410bcd76aa1bbfdf29fbcfc00f90f90f"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0036.png",
+      "size_bytes": 174821,
+      "sha256": "3bf5e09595344d1271c57e9c182381636253ec21ef121e8c69a79bd00b477af6"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0037.png",
+      "size_bytes": 175052,
+      "sha256": "7ead324917fee711e4d74c4ad5eef8991719dbf6de5cf35cf9b6b3c6bc38ac2c"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0038.png",
+      "size_bytes": 175661,
+      "sha256": "204b0b05b9ea062f9f2174e1749ecf0e1ede537951c81f1371fbf20d82ca3919"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0039.png",
+      "size_bytes": 175968,
+      "sha256": "ca07ee5910672adec994d2eec46e0d2c0309042cb5558cfa6401863571438ac6"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0040.png",
+      "size_bytes": 176731,
+      "sha256": "2bc547e766397f0e35fa0137f42732e6366c646ed9aa37d1a7a20c592f692925"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0041.png",
+      "size_bytes": 176231,
+      "sha256": "5060d9499dad0d958fdb1a2f75d1237686d85a033934e39661910ed3ad58d6be"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0042.png",
+      "size_bytes": 176342,
+      "sha256": "ab7162820a0223c3c207b539b0840fd1d1a4f4536323e80434ba2b7769ddd7b7"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0043.png",
+      "size_bytes": 176122,
+      "sha256": "59dc58f649cf6aa9cf037b11fecd7c03bbf1a3b001a640eb8e5e56b758a60e6c"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0044.png",
+      "size_bytes": 176313,
+      "sha256": "a85b607542a5aad2fe3ce8c41d005c00e2eb1834808a5ba0b7d32d8953f3b9dd"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0045.png",
+      "size_bytes": 176119,
+      "sha256": "e455bf7398be80245c6d081dd8fe7c20430bc9a2146557a0ff9f6511b9d8ac2d"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0046.png",
+      "size_bytes": 175829,
+      "sha256": "177d27685779477f6809325d3f646c32e61a26d116ee27488b502ff26d89ef6f"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0047.png",
+      "size_bytes": 175697,
+      "sha256": "b5885613253a1aaae333e9c6547b52911a6e18dd4fba3299314ed71b48e0626f"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0048.png",
+      "size_bytes": 175738,
+      "sha256": "e517d07b8a13d0fc4dfa8bdeb79ef2467c37736f9f00214f8ae18c7678473d44"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0049.png",
+      "size_bytes": 175561,
+      "sha256": "71cec2c3ea8c1892803a80ba061bc953ada940a6ac09e703498681d585b99682"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0050.png",
+      "size_bytes": 175472,
+      "sha256": "64e4ecdab9eef5fc4ea39a1da70ddf68b956cfdff60ef1a64e30d17789636464"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0051.png",
+      "size_bytes": 175249,
+      "sha256": "a80fe0fc7b24e7035841ff7c37e61610547608b21d813c7521266ee612aec0df"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0052.png",
+      "size_bytes": 175214,
+      "sha256": "54477ba7a8d6a41b5ac5398cce5135efacbd6070d498ad2452bfc51ef7177f4c"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0053.png",
+      "size_bytes": 175141,
+      "sha256": "a7a4a2d3581a25667d23b42ca50a9643e76cf9afacb0578a60a8626e06097fe6"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0054.png",
+      "size_bytes": 175054,
+      "sha256": "7d1adb7609c02bf9ae9027b7ce09201d652f69321cf9106ec243406435d8e82e"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0055.png",
+      "size_bytes": 174449,
+      "sha256": "35e0eba8c2e5edd4e94cfb2879a2ee7ee3d12691ddd9e94f5a5111d77cd478f3"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0056.png",
+      "size_bytes": 175288,
+      "sha256": "96f6ef600b956282a253e401eceb38b40230ff5eb018bd7e1bf95cc00c5af59c"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0057.png",
+      "size_bytes": 176100,
+      "sha256": "74d7611d238ea571984dbafa078576547b6a4dd17140bea317e8e5ae3c114d65"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0058.png",
+      "size_bytes": 176564,
+      "sha256": "93e5083b6e6a0e6a8f55e002c1caa83e920e99daf8694363e60a360d5ec61a6f"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0059.png",
+      "size_bytes": 176775,
+      "sha256": "a093f6966943c8fd572c7995afd0df07444e8888a9c347f99bd96cd21d4c83e5"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0060.png",
+      "size_bytes": 176769,
+      "sha256": "d6b352615182203f9e524cde6a4fb08ca6178c6e05657c05120c8592ab5c6103"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0061.png",
+      "size_bytes": 176977,
+      "sha256": "172d55cf17cb190f10ba983cc0c7daab3d824d06bfa1f70fb91bc22d443c7038"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0062.png",
+      "size_bytes": 176800,
+      "sha256": "ffd65110a0c82cad4d487f1732d4ec3f6a7c78dc3fd479fd2bc0278f972c5619"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0063.png",
+      "size_bytes": 176926,
+      "sha256": "ac230211481c1e9817dd456e7b279a5a1aaf572ab85246ec259a78596b42464e"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0064.png",
+      "size_bytes": 176876,
+      "sha256": "921ff4ce2fedf5f162e06c9bbd6f160a395aba0c096d7fdd777646f38a464d11"
+    },
+    {
+      "path": "demo_assets/demo_frames/frame_0065.png",
+      "size_bytes": 176810,
+      "sha256": "f98593d042fb84397348baac2793753e83d418c440ef41e9edb51bd0b367d7dc"
+    },
+    {
+      "path": "demo_assets/grasp_bottle.gif",
+      "size_bytes": 7995042,
+      "sha256": "28d8e096c86dc4af6230620f017db8842979edb07fa8f354c233384bea8075d4"
+    },
+    {
+      "path": "demo_assets/grasp_cube.gif",
+      "size_bytes": 4810303,
+      "sha256": "c8c74d090e7ca5ad571514d3cab4020d78fe69900101e238f5fbd9aa3418c07d"
+    },
+    {
+      "path": "demo_assets/grasp_cylinder.gif",
+      "size_bytes": 2856972,
+      "sha256": "94260b9f067016335838536e4d53ebe3e1867cf2b8aec6c37086c89405fa8049"
+    },
+    {
+      "path": "demo_assets/screenshots/bottle_grasped.png",
+      "size_bytes": 446121,
+      "sha256": "359c46872a84ddd86a9a6430f1a510d2cbc675210328fcce920f8280edb7b209"
+    },
+    {
+      "path": "demo_assets/screenshots/cube_grasped.png",
+      "size_bytes": 433120,
+      "sha256": "0fc638cec352fd02519fa5379c70e7cf740a57210dd55a72524f5186c004d0b2"
+    },
+    {
+      "path": "demo_assets/screenshots/cylinder_grasped.png",
+      "size_bytes": 435596,
+      "sha256": "c055aaed979cbe58d6fbcc7e9ce94a7fe215f92ae66a9f6b3eb6dfd2bfccec72"
+    },
+    {
+      "path": "docs/build_notes.md",
+      "size_bytes": 5674,
+      "sha256": "50fb786fab3303f0c13530f3aaafc1624091360844f3ade0447b0b608edb3e66"
+    },
+    {
+      "path": "docs/final_report.pdf",
+      "size_bytes": 415096,
+      "sha256": "3c23ef2d8118e78f214f1ad75ca07d34cfc3bf0de22b644d9329861ec9c403ec"
+    },
+    {
+      "path": "docs/grasp_trace.png",
+      "size_bytes": 111449,
+      "sha256": "454702c4e2eb5b3ff82f6fbc7380839c7f924695672ee476bda3982239d276e3"
+    },
+    {
+      "path": "examples/object_models/README.md",
+      "size_bytes": 238,
+      "sha256": "e1f0f99b4f29c4699f016e0564f4c89d983247201010552cbb5ff00b3b10557b"
+    },
+    {
+      "path": "examples/object_models/cube_18mm.obj",
+      "size_bytes": 425,
+      "sha256": "9ae6c2c01ee0db8b903e97b478c9d8fc6ec75365a3c334fdce4e746d608d2f3b"
+    },
+    {
+      "path": "examples/object_models/cube_18mm.stl",
+      "size_bytes": 684,
+      "sha256": "aca79741cd1b956e72513e638441d23c107ae4674ef83bf05a4373c51d44838b"
+    },
+    {
+      "path": "examples/object_models/cylinder_25mm.obj",
+      "size_bytes": 5591,
+      "sha256": "0e43c4511325508dc1c618dcad0f04ae362abed3889d2733a9f6cb15475c19cd"
+    },
+    {
+      "path": "examples/object_models/cylinder_25mm.stl",
+      "size_bytes": 9684,
+      "sha256": "f922262b4b7ea9f4c9f2cb438b1f26dd224922b7a97a6d91ad97259317a712f5"
+    },
+    {
+      "path": "examples/object_models/sphere_24mm.obj",
+      "size_bytes": 40715,
+      "sha256": "6cdeb8f0df4127ca9a3dc4de5870d5d2b0f00b15170e9043b576750cc5936345"
+    },
+    {
+      "path": "examples/object_models/sphere_24mm.stl",
+      "size_bytes": 64084,
+      "sha256": "39518e953b2f1efebfef57ff022863734c63beaf7aba8f8460425e51d1614a91"
+    },
+    {
+      "path": "examples/test_scenes/README.md",
+      "size_bytes": 229,
+      "sha256": "4aea15bcb1eabc3550b7c1887ab24dbaae827ffa801edf9cf3a6e8f5266eddbc"
+    },
+    {
+      "path": "examples/test_scenes/example_scene_cylinder.xml",
+      "size_bytes": 1001,
+      "sha256": "50b5fdb110e19e21a7a37bf6a2dccfd9741243965858ad1fcbefab266f34ff49"
+    },
+    {
+      "path": "examples/test_scenes/example_scene_multi.xml",
+      "size_bytes": 998,
+      "sha256": "6f77999ccbc6a914bb6ae7f4e062604ea5f2ff72cbf0d5ed43c84f0c21c01d75"
+    },
+    {
+      "path": "gen_poster.py",
+      "size_bytes": 5390,
+      "sha256": "acb4bc6fe1b4f4b07d37ab53bd53b81b9898333dc5314644040092b74a0f30b0"
+    },
+    {
+      "path": "gen_report.py",
+      "size_bytes": 14423,
+      "sha256": "4cfa27b737d9e55355c92cb49dedc883ec19483f3314145c3310120e8dae6dea"
+    },
+    {
+      "path": "gen_slides.py",
+      "size_bytes": 6039,
+      "sha256": "bc59586a59204f1f1d731c1695ab2ca3d90d7149d43ae18871de880141cca91e"
+    },
+    {
+      "path": "hardware/BOM.csv",
+      "size_bytes": 2376,
+      "sha256": "965b5dbb2855e047911519affd87b4c9a0204404a72592b409f69446bb9f750f"
+    },
+    {
+      "path": "hardware/assembly_guide.md",
+      "size_bytes": 3638,
+      "sha256": "c5a5e5c765c975791f596afcd228bb06d4f610207a5aa2d8bf308b8d672d75ad"
+    },
+    {
+      "path": "hardware/footprints/README.md",
+      "size_bytes": 632,
+      "sha256": "04e38615c6be8b93eb5f8894985abe9ee35f240e528e3c257e35d6270f9231db"
+    },
+    {
+      "path": "hardware/footprints/servo_header_3p.kicad_mod",
+      "size_bytes": 570,
+      "sha256": "0a21b7b2b443442e0a80d3376ccc5a5fec6a45dcbae4367e730a582b96b510c5"
+    },
+    {
+      "path": "hardware/pcb_schematic.png",
+      "size_bytes": 90890,
+      "sha256": "f56105cb44ddc18278672410f07718a1610fde753b79cd9d00a414fb704b2479"
+    },
+    {
+      "path": "hardware/wiring_diagram.png",
+      "size_bytes": 78407,
+      "sha256": "f2581629e346c03b51b670f6f8d3c9791047597d608fdcedaa10554705a0b4b1"
+    },
+    {
+      "path": "mujoco_sim/docker/Dockerfile",
+      "size_bytes": 811,
+      "sha256": "a7c2b2fcda0042d89a36b03950a34642a979062eff81f235933098cce6dda15a"
+    },
+    {
+      "path": "mujoco_sim/docker/README.md",
+      "size_bytes": 488,
+      "sha256": "92a4d42796d35404408f07c4f028c58bc6c19f8055aca4d00c7da135aafd7119"
+    },
+    {
+      "path": "mujoco_sim/gripper_core.xml",
+      "size_bytes": 10343,
+      "sha256": "8cc8bf27be6525a452d866eecd08136f6006373980c0edc59c3ee56c4e46ae49"
+    },
+    {
+      "path": "mujoco_sim/meshes/distal_phalanx.stl",
+      "size_bytes": 52484,
+      "sha256": "13537ea40b494c407adf324028ecb7eb0e8cee63621b9afde09417b3f128e737"
+    },
+    {
+      "path": "mujoco_sim/meshes/distal_phalanx_col.stl",
+      "size_bytes": 26684,
+      "sha256": "3fb0955cea543f21be5e1f4c658fe71b46e01c7d3b433f2e34c77883c1bf3e55"
+    },
+    {
+      "path": "mujoco_sim/meshes/fingertip_pad.stl",
+      "size_bytes": 26284,
+      "sha256": "e6bfc3deb177f17e3c040e687d6d7d9fa24d3cc347918548e1386ee47d0b21b1"
+    },
+    {
+      "path": "mujoco_sim/meshes/fingertip_pad_col.stl",
+      "size_bytes": 26284,
+      "sha256": "b5fef16f5cc0f445deab9c0840be55c31ae25599b2a4c63a89f53b34746bb0e7"
+    },
+    {
+      "path": "mujoco_sim/meshes/palm_base.stl",
+      "size_bytes": 66084,
+      "sha256": "af06343c543d1b19b9ec1c078321cf5913a8a681e5b84b6a5fc3d99a75f3b76b"
+    },
+    {
+      "path": "mujoco_sim/meshes/palm_base_col.stl",
+      "size_bytes": 2684,
+      "sha256": "6317cf0a04f2a2bbebe45a4c7b791b4ea71581c2e1e3d21b4c572ae0591c4fcd"
+    },
+    {
+      "path": "mujoco_sim/meshes/proximal_phalanx.stl",
+      "size_bytes": 77084,
+      "sha256": "3f3ed9fe53dc32fa84fa56274fdde32336d72f72cc4f8a75b6f7c72c2cd2050e"
+    },
+    {
+      "path": "mujoco_sim/meshes/proximal_phalanx_col.stl",
+      "size_bytes": 26284,
+      "sha256": "ddaea8e6c230e7c7c5de67ee4438739028402e5990d0137bf5a1a2ec5f421137"
+    },
+    {
+      "path": "mujoco_sim/meshes/servo_bracket.stl",
+      "size_bytes": 1284,
+      "sha256": "8ba2b3ec33c55d5bf4801bd5faed7031b02f30d3b5c3c39e209a815f531bb2a0"
+    },
+    {
+      "path": "mujoco_sim/meshes/servo_bracket_col.stl",
+      "size_bytes": 1084,
+      "sha256": "34a3264e281ae284bb097d543193e49596e3021e748880a1e1cd9677986d6f9d"
+    },
+    {
+      "path": "mujoco_sim/model.xml",
+      "size_bytes": 995,
+      "sha256": "a6b1304de100dff7c8ff377bdc566ba3554bb0e979984772927eb3aedca677d2"
+    },
+    {
+      "path": "mujoco_sim/record_demo.sh",
+      "size_bytes": 916,
+      "sha256": "1c533fa761bffe1176d569f74482f1665e57ece63a4a95b62c0015dd5a254d93"
+    },
+    {
+      "path": "mujoco_sim/requirements.txt",
+      "size_bytes": 415,
+      "sha256": "dd6cfdce78ae9e53561166ce4c7b3ea511a5f4dfafe4427d33812ced4a304922"
+    },
+    {
+      "path": "mujoco_sim/run_sim.py",
+      "size_bytes": 6458,
+      "sha256": "7d078c434b38e936aaeaea0735fdef1107ef810546abf51cd1a122e58cef0ce1"
+    },
+    {
+      "path": "mujoco_sim/scenes/scene_bottle.xml",
+      "size_bytes": 1102,
+      "sha256": "c92a953f7c2d67d8bf06b05a6a17c5e30c8a7b60c82eb663cc142d772201c86e"
+    },
+    {
+      "path": "mujoco_sim/scenes/scene_cube.xml",
+      "size_bytes": 993,
+      "sha256": "19aed61cc38a9543a805cfb541cf65c68d11e25a3cd5fce1ed49c8ceb9cf66c1"
+    },
+    {
+      "path": "mujoco_sim/scenes/scene_cylinder.xml",
+      "size_bytes": 959,
+      "sha256": "512c64f33cac2eaba9bf0184afea31cf7b6f853f600b95e1e7f9b93aab04730b"
+    },
+    {
+      "path": "mujoco_sim/scenes/scene_multi.xml",
+      "size_bytes": 956,
+      "sha256": "f34721b6fb17562eb689fd957b5992c654ade5dd88a28c5aed01ab1f73727e56"
+    },
+    {
+      "path": "mujoco_sim/textures/metal.png",
+      "size_bytes": 270092,
+      "sha256": "68b177976ad378009130e6d8f562fc08ee34cecb3df2d246fc6e3e04f1786cd7"
+    },
+    {
+      "path": "mujoco_sim/textures/rubber.png",
+      "size_bytes": 548347,
+      "sha256": "bcc3ba331680882cf9b99a7d269f57b826c44d0f6e81c3cef1b59772f06ce196"
+    },
+    {
+      "path": "mujoco_sim/textures/wood.png",
+      "size_bytes": 520284,
+      "sha256": "375fa65ce20fcd9928737871b594b1de45c484d13fb6675dfb9dc3dcabe19f20"
+    },
+    {
+      "path": "presentation/poster.pdf",
+      "size_bytes": 1048320,
+      "sha256": "2038ac8a73f96ca37f6ec19d8efb5015642396b15f80cc4e6935986178d0183c"
+    },
+    {
+      "path": "presentation/slides.pdf",
+      "size_bytes": 1228861,
+      "sha256": "f355ef4c88277df3206b3e98ea44faaa3010bc7487067687f350d7e4ab516bdb"
+    },
+    {
+      "path": "repo_scripts/create_zip_manifest.sh",
+      "size_bytes": 1290,
+      "sha256": "68102e4d3cbb10c7b2ea06a0259dcdbf00e1b57293d8396bf9dbc7a8bc418d5d"
+    },
+    {
+      "path": "repo_scripts/run_all.sh",
+      "size_bytes": 907,
+      "sha256": "7bf6be29bc4ebf1f11256bb6f3caf9970cb1d25746b2e383ff89fc66db3eca95"
+    },
+    {
+      "path": "ros_package/gripper_ros/README.md",
+      "size_bytes": 822,
+      "sha256": "a34716cf6fd083f837fae3b67f040e151ae450d7a769106c962a78f3f7ffd956"
+    },
+    {
+      "path": "ros_package/gripper_ros/gripper_ros/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ros_package/gripper_ros/gripper_ros/grasp_commander.py",
+      "size_bytes": 982,
+      "sha256": "9c6110a09d85ecfb79780f78c9a146175df69e2d194cc0840921a255820d0181"
+    },
+    {
+      "path": "ros_package/gripper_ros/gripper_ros/hardware_node.py",
+      "size_bytes": 754,
+      "sha256": "2cc8b572f4d845c75911e8c32dc7c2e317e490b9ad0073689ef11dd502421a17"
+    },
+    {
+      "path": "ros_package/gripper_ros/gripper_ros/sim_node.py",
+      "size_bytes": 2440,
+      "sha256": "5e81eaeff448fd5100b6dd430ab6d04b2db832f2fff45a6c7b9b55c24183b5aa"
+    },
+    {
+      "path": "ros_package/gripper_ros/launch/gripper_hardware.launch.py",
+      "size_bytes": 376,
+      "sha256": "22a91f868f7828bac577823d7d53a6d99a52718596fece0d4d75c9d7874218b0"
+    },
+    {
+      "path": "ros_package/gripper_ros/launch/gripper_sim.launch.py",
+      "size_bytes": 466,
+      "sha256": "ea0bd0ab5c891500f8feb7c119bd1b4c22d31c3028ba56eb2b17a030c8f7528a"
+    },
+    {
+      "path": "ros_package/gripper_ros/msg/GraspCommand.msg",
+      "size_bytes": 249,
+      "sha256": "3152da3cb020dad72d011dc02b2e63c3e97fc3f6424a2f8ff7882382ef10db7a"
+    },
+    {
+      "path": "ros_package/gripper_ros/package.xml",
+      "size_bytes": 728,
+      "sha256": "a1a9c74e52a15d45e6ffb2bdadaee9925ab50b6dd7b92418518d1a319d7af672"
+    },
+    {
+      "path": "ros_package/gripper_ros/resource/gripper_ros",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ros_package/gripper_ros/setup.py",
+      "size_bytes": 846,
+      "sha256": "b050b6ae6287083e62deb8d9973382d066e86bb1fc41431b2722fd13a7defbba"
+    },
+    {
+      "path": "system_id/id_data/chirp_response_f0_prox.csv",
+      "size_bytes": 25534,
+      "sha256": "a59bb6298cabe762c7e1c2932b66a72f02eaf5c19433f0a6a2ab05301f26c2b0"
+    },
+    {
+      "path": "system_id/id_data/step_response_f0_prox.csv",
+      "size_bytes": 25506,
+      "sha256": "0f8545603480761bb82639402a1b46dac7d2fd446ed48c48bb044829a0ca586c"
+    },
+    {
+      "path": "system_id/id_notebooks/system_identification.ipynb",
+      "size_bytes": 97858,
+      "sha256": "04abdf4568e04b8b25738c2b2f9e263467507bba16a5c687e6ea046ffe666c2d"
+    },
+    {
+      "path": "system_id/id_results.json",
+      "size_bytes": 1457,
+      "sha256": "91d5e417fd54dc95f3e9064867e0ec4876bd17aef187aa84e6fbb0b90e9cff67"
+    },
+    {
+      "path": "system_id/id_results_plot.png",
+      "size_bytes": 45885,
+      "sha256": "b54e41ec9584f13243913f414505bdd1c6f494885ccc6ceeb410b0f713d882a8"
+    },
+    {
+      "path": "tests_and_benchmarks/benchmark_results_hw.csv",
+      "size_bytes": 872,
+      "sha256": "2c4765e31fd7d0607d0984eab81abc0b0d4888de31321fe0425c725110087400"
+    },
+    {
+      "path": "tests_and_benchmarks/benchmark_results_sim.csv",
+      "size_bytes": 747,
+      "sha256": "6428306ceb3f19600bebc196569d814e9ea1e8163a68e4315fb9112dfae31295"
+    },
+    {
+      "path": "tests_and_benchmarks/benchmark_script.py",
+      "size_bytes": 7243,
+      "sha256": "a89d10902284c0e45483bc6395735ebd491e5dee26b820e76599b7b73f7728e3"
+    },
+    {
+      "path": "tests_and_benchmarks/benchmark_summary.png",
+      "size_bytes": 65906,
+      "sha256": "63fadb6c67ca78cfd6a926fd745dce24030194c8ff3fe9b1539820f0ca4e6981"
+    }
+  ]
+}

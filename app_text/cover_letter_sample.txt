@@ -1,0 +1,34 @@
+COVER LETTER (sample)
+
+Dear Agile Robots Hiring Team,
+
+I am writing to express my strong interest in joining Agile Robots SE. Your work
+combining high-precision manipulators with force/torque sensing and learning-
+based control is precisely the intersection I want to build my career in, and I
+have tried to demonstrate that fit concretely rather than just describe it.
+
+To do so, I built an adaptive anthropomorphic three-finger gripper as a complete
+mini-project. I generated the mechanism in parametric CAD, derived its mass and
+inertia properties, and used them to build a physically faithful MuJoCo model.
+On top of it I implemented a joint-space impedance controller and a grasp state
+machine, then validated the system on a ten-object benchmark and identified
+second-order joint dynamics from step and chirp responses. I also mirrored the
+control stack onto a Raspberry Pi + Arduino hardware design with the safety
+layers (soft limits, watchdog, e-stop) that any real manipulator needs.
+
+What I value most about the project is the honesty of the engineering loop:
+the grasp did not work at first, and I diagnosed why — contact geometry relative
+to the centre of mass, hand-reaction forces, and wrist-stage stiffness — using
+instrumentation rather than guesswork, then fixed it in both the model and the
+controller. That iterative, physically-grounded debugging is how I would
+contribute to your manipulation and control teams.
+
+I would welcome the opportunity to discuss how my background in mechatronics,
+simulation, and control could support Agile Robots' mission. Thank you for your
+consideration.
+
+Sincerely,
+[Your Name]
+
+NOTE: This is a template — personalise the opening, insert your name/contact,
+and tailor the middle paragraph to the specific role you are applying for.

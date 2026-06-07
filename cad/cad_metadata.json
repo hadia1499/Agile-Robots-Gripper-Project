@@ -1,0 +1,160 @@
+{
+  "units": "SI (kg, m). CAD authored in mm, scaled 0.001 in MuJoCo.",
+  "material_density_kg_m3": {
+    "PLA": 1240.0,
+    "TPU": 1210.0
+  },
+  "parts": {
+    "palm_base": {
+      "mass_kg": 0.070736,
+      "volume_m3": 5.7045e-05,
+      "center_of_mass_m": [
+        -0.0,
+        0.0,
+        0.006
+      ],
+      "inertia_tensor_kg_m2": [
+        [
+          3.122e-05,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          3.122e-05,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          6.0741e-05
+        ]
+      ],
+      "watertight": true,
+      "material": "PLA"
+    },
+    "proximal_phalanx": {
+      "mass_kg": 0.013351,
+      "volume_m3": 1.0767e-05,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia_tensor_kg_m2": [
+        [
+          5.57e-07,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          2.432e-06,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          2.573e-06
+        ]
+      ],
+      "watertight": true,
+      "material": "PLA"
+    },
+    "distal_phalanx": {
+      "mass_kg": 0.008221,
+      "volume_m3": 6.63e-06,
+      "center_of_mass_m": [
+        0.000746,
+        0.0,
+        0.0
+      ],
+      "inertia_tensor_kg_m2": [
+        [
+          2.58e-07,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          9.85e-07,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.059e-06
+        ]
+      ],
+      "watertight": true,
+      "material": "PLA"
+    },
+    "fingertip_pad": {
+      "mass_kg": 0.001504,
+      "volume_m3": 1.243e-06,
+      "center_of_mass_m": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "inertia_tensor_kg_m2": [
+        [
+          2.7e-08,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          4.3e-08,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          6.4e-08
+        ]
+      ],
+      "watertight": true,
+      "material": "TPU"
+    },
+    "servo_bracket": {
+      "mass_kg": 0.006696,
+      "volume_m3": 5.4e-06,
+      "center_of_mass_m": [
+        0.0,
+        0.010278,
+        0.006944
+      ],
+      "inertia_tensor_kg_m2": [
+        [
+          1.122e-06,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          1.347e-06,
+          -3.82e-07
+        ],
+        [
+          -0.0,
+          -3.82e-07,
+          1.561e-06
+        ]
+      ],
+      "watertight": true,
+      "material": "PLA"
+    }
+  },
+  "assembly": {
+    "name": "gripper_assembly",
+    "components": [
+      "palm_base",
+      "3x proximal_phalanx",
+      "3x distal_phalanx",
+      "3x fingertip_pad"
+    ],
+    "finger_pitch_deg": 120,
+    "total_mass_kg": 0.14
+  }
+}

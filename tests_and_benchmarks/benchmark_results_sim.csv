@@ -1,0 +1,11 @@
+object,shape,mass_kg,success,lift_dz_m,offcenter_m,time_to_grasp_s,peak_force_N,steady_force_N,sim_walltime_s
+cube_small,box,0.04,1,0.1719,0.0139,1.702,708.12,9.16,1.14
+cube_medium,box,0.05,0,-0.283,0.3918,1.702,365.9,0.0,0.94
+cube_heavy,box,0.1,1,0.1506,0.0492,1.702,565.47,18.28,0.91
+cylinder_thin,cylinder,0.05,1,0.1709,0.0142,1.702,186.0,37.1,1.3
+cylinder_std,cylinder,0.06,1,0.1634,0.0017,1.702,264.78,31.64,1.32
+cylinder_wide,cylinder,0.08,1,0.0997,0.0208,1.702,423.35,110.38,1.23
+bottle,bottle,0.05,1,0.123,0.0121,1.702,721.41,721.39,0.97
+bottle_heavy,bottle,0.09,1,0.1245,0.0146,1.702,767.17,767.17,0.86
+sphere,sphere,0.05,1,0.1655,0.0115,1.702,198.9,0.49,0.63
+sphere_heavy,sphere,0.09,1,0.1644,0.0077,1.702,232.13,19.71,0.56

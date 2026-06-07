@@ -1,0 +1,18 @@
+FAVORITE TOPIC — Compliant, adaptive grasping
+
+My favourite topic in robotics is compliant manipulation: making a hand that
+adapts to objects instead of fighting them. What fascinates me is that
+"grasping" is deceptively hard — a rigid position-controlled finger either
+misses or crushes, while a well-tuned impedance law lets the same finger wrap an
+unknown shape and hold it stably with modest force. In this project I leaned
+into that idea directly: the fingers are torque-controlled with a configurable
+stiffness/damping (tau = K(q_des - q) - D q_dot), so lowering K yields a soft,
+conforming grasp and raising it yields a firm one. Getting a free object to lift
+reliably in simulation taught me a lot about contact physics — where the contact
+normal points relative to the centre of mass, why a converging fingertip cage
+can eject a sphere, and how the grasp reaction can push the whole hand off the
+object if the wrist stage isn't stiff. Diagnosing those failure modes with
+contact-force instrumentation, and then fixing them in the mechanism and the
+controller, is exactly the kind of problem I want to work on at Agile Robots:
+tightly coupled hardware, control, and physics, where the simulation has to be
+honest enough to trust.

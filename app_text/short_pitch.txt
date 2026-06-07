@@ -1,0 +1,11 @@
+SHORT PITCH (≈100 words)
+
+I designed and simulated an adaptive anthropomorphic three-finger gripper end to
+end: parametric CAD of the palm, phalanges and compliant TPU fingertips; a
+physically-grounded MuJoCo model built directly from the CAD mass/inertia data;
+and a joint-space impedance controller wrapped in a grasp state machine that
+approaches, closes, and lifts. The same controller is mirrored on a Raspberry
+Pi + Arduino hardware stack with proper safety (soft limits, command watchdog,
+e-stop). I verified the grasp across a ten-object benchmark (9/10 lifted) and
+identified second-order joint models from step/chirp data. It reflects how I
+like to work — from mechanism to control to validation.

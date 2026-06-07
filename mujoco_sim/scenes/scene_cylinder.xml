@@ -1,0 +1,27 @@
+<mujoco model="scene_cylinder">
+  <compiler meshdir="../meshes" texturedir="../textures" angle="radian"
+            autolimits="true"/>
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast"
+          cone="elliptic" iterations="100" ls_iterations="50">
+    <flag multiccd="enable"/>
+  </option>
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+    <quality shadowsize="2048"/>
+    <headlight diffuse="0.5 0.5 0.5" ambient="0.3 0.3 0.3"/>
+  </visual>
+
+  <include file="../gripper_core.xml"/>
+
+  <worldbody>
+    <body name="pedestal" pos="0 0 0.2790">
+      <geom type="cylinder" size="0.01 0.0090" rgba="0.45 0.45 0.5 1"
+            friction="0.6 0.01 0.001"/>
+    </body>
+    <body name="cylinder" pos="0 0 0.308">
+      <freejoint/>
+      <geom type="cylinder" size="0.025 0.02" rgba="0.3 0.7 0.4 1" mass="0.06"
+            friction="1.4 0.02 0.001" solref="0.012 1" solimp="0.94 0.99 0.001"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,188 @@
+<mujoco model="adaptive_3finger_gripper_core">
+  <!-- Shared gripper definition. Included by model.xml and scenes/*.xml. -->
+  <default>
+    <joint damping="0.04" armature="0.002" frictionloss="0.002"/>
+    <geom solref="0.012 1" solimp="0.9 0.97 0.001" margin="0.001"/>
+    <default class="finger"><geom rgba="0.25 0.45 0.7 1"/></default>
+  </default>
+
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1="0.2 0.25 0.3"
+             rgb2="0.28 0.33 0.4" width="512" height="512"/>
+    <texture name="wood" type="2d" file="wood.png"/>
+    <texture name="metal" type="2d" file="metal.png"/>
+    <texture name="rubbertex" type="2d" file="rubber.png"/>
+    <material name="floor" texture="grid" texrepeat="8 8" reflectance="0.1"/>
+    <material name="wood" texture="wood" texrepeat="2 2" reflectance="0.05"/>
+    <material name="metal" texture="metal" specular="0.6" shininess="0.6"/>
+    <material name="rubber" texture="rubbertex" rgba="0.15 0.15 0.17 1"/>
+    <material name="part" rgba="0.27 0.46 0.71 1" specular="0.3" shininess="0.3"/>
+    <material name="col" rgba="0.9 0.4 0.2 0.0"/>
+    <mesh name="palm_base" file="palm_base.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="proximal_phalanx" file="proximal_phalanx.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="distal_phalanx" file="distal_phalanx.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+
+  <worldbody>
+    <light name="key" pos="0.3 -0.3 1.2" dir="-0.3 0.3 -1" diffuse="0.8 0.8 0.8"/>
+    <light name="fill" pos="-0.4 0.2 1.0" dir="0.4 -0.2 -1" diffuse="0.3 0.3 0.35"/>
+    <geom name="floor" type="plane" size="1 1 0.05" material="floor"/>
+    <!-- table (top surface at z = 0.27, inside the finger grasp volume) -->
+    <body name="table" pos="0 0 0.135">
+      <geom name="table_top" type="box" size="0.25 0.25 0.135" material="wood"
+            friction="0.8 0.01 0.001"/>
+    </body>
+
+    <!-- vertical lift carriage (represents the robot wrist/last axis) -->
+    <body name="carriage" pos="0 0 0.42">
+      <joint name="lift" type="slide" axis="0 0 1" range="-0.06 0.16"/>
+      <geom name="mount" type="cylinder" size="0.018 0.05" material="metal"
+            contype="0" conaffinity="0"/>
+      <body name="palm" pos="0 0 -0.06">
+        <inertial pos="0 0 0" mass="0.07074"
+                  diaginertia="3.122e-05 3.122e-05 6.074e-05"/>
+        <geom name="palm_vis" type="mesh" mesh="palm_base" euler="0 0 0"
+              material="part" contype="0" conaffinity="0" group="2"/>
+        <geom name="palm_col" type="cylinder" size="0.05 0.006" material="col"
+              group="3" friction="0.6 0.01 0.001"/>
+
+      <body name="f0_mount" euler="0 0 0">
+        <body name="f0_base" pos="0.045 0 0" euler="0 0.0 0">
+          <!-- proximal phalanx: hinge about local Y, positive = curl inward -->
+          <body name="f0_prox" pos="0 0 0">
+            <joint name="f0_prox" type="hinge" axis="0 1 0" range="-0.2 1.6"/>
+            <inertial pos="0 0 -0.0225" mass="0.01335"
+                      diaginertia="5.570e-07 2.432e-06 2.573e-06"/>
+            <geom name="f0_prox_vis" type="mesh" mesh="proximal_phalanx"
+                  pos="0 0 -0.0225" euler="0 1.5708 0" material="part"
+                  contype="0" conaffinity="0" group="2"/>
+            <geom name="f0_prox_col" type="capsule"
+                  fromto="0 0 -0.004 0 0 -0.045" size="0.0075" material="col"
+                  group="3" friction="1.0 0.01 0.001"/>
+            <!-- distal phalanx -->
+            <body name="f0_dist" pos="0 0 -0.045">
+              <joint name="f0_dist" type="hinge" axis="0 1 0" range="-0.1 1.7"/>
+              <inertial pos="0 0 -0.0175" mass="0.00822"
+                        diaginertia="2.580e-07 9.850e-07 1.059e-06"/>
+              <geom name="f0_dist_vis" type="mesh" mesh="distal_phalanx"
+                    pos="0 0 -0.0175" euler="0 1.5708 0" material="part"
+                    contype="0" conaffinity="0" group="2"/>
+              <geom name="f0_dist_col" type="capsule"
+                    fromto="0 0 -0.004 0 0 -0.035" size="0.00675" material="col"
+                    group="3" friction="1.2 0.02 0.001"/>
+              <!-- soft fingertip pad (high friction + adhesion contact patch) -->
+              <geom name="f0_pad" type="box" size="0.010 0.008 0.005"
+                    pos="-0.006 0 -0.035" mass="0.00150" material="rubber"
+                    friction="2.0 0.05 0.002" margin="0.004" gap="0.004"
+                    solref="0.01 1" solimp="0.95 0.99 0.001"/>
+              <site name="f0_tip" pos="-0.006 0 -0.035" size="0.004"/>
+            </body>
+          </body>
+        </body>
+      </body>
+
+      <body name="f1_mount" euler="0 0 120">
+        <body name="f1_base" pos="0.045 0 0" euler="0 0.0 0">
+          <!-- proximal phalanx: hinge about local Y, positive = curl inward -->
+          <body name="f1_prox" pos="0 0 0">
+            <joint name="f1_prox" type="hinge" axis="0 1 0" range="-0.2 1.6"/>
+            <inertial pos="0 0 -0.0225" mass="0.01335"
+                      diaginertia="5.570e-07 2.432e-06 2.573e-06"/>
+            <geom name="f1_prox_vis" type="mesh" mesh="proximal_phalanx"
+                  pos="0 0 -0.0225" euler="0 1.5708 0" material="part"
+                  contype="0" conaffinity="0" group="2"/>
+            <geom name="f1_prox_col" type="capsule"
+                  fromto="0 0 -0.004 0 0 -0.045" size="0.0075" material="col"
+                  group="3" friction="1.0 0.01 0.001"/>
+            <!-- distal phalanx -->
+            <body name="f1_dist" pos="0 0 -0.045">
+              <joint name="f1_dist" type="hinge" axis="0 1 0" range="-0.1 1.7"/>
+              <inertial pos="0 0 -0.0175" mass="0.00822"
+                        diaginertia="2.580e-07 9.850e-07 1.059e-06"/>
+              <geom name="f1_dist_vis" type="mesh" mesh="distal_phalanx"
+                    pos="0 0 -0.0175" euler="0 1.5708 0" material="part"
+                    contype="0" conaffinity="0" group="2"/>
+              <geom name="f1_dist_col" type="capsule"
+                    fromto="0 0 -0.004 0 0 -0.035" size="0.00675" material="col"
+                    group="3" friction="1.2 0.02 0.001"/>
+              <!-- soft fingertip pad (high friction + adhesion contact patch) -->
+              <geom name="f1_pad" type="box" size="0.010 0.008 0.005"
+                    pos="-0.006 0 -0.035" mass="0.00150" material="rubber"
+                    friction="2.0 0.05 0.002" margin="0.004" gap="0.004"
+                    solref="0.01 1" solimp="0.95 0.99 0.001"/>
+              <site name="f1_tip" pos="-0.006 0 -0.035" size="0.004"/>
+            </body>
+          </body>
+        </body>
+      </body>
+
+      <body name="f2_mount" euler="0 0 240">
+        <body name="f2_base" pos="0.045 0 0" euler="0 0.0 0">
+          <!-- proximal phalanx: hinge about local Y, positive = curl inward -->
+          <body name="f2_prox" pos="0 0 0">
+            <joint name="f2_prox" type="hinge" axis="0 1 0" range="-0.2 1.6"/>
+            <inertial pos="0 0 -0.0225" mass="0.01335"
+                      diaginertia="5.570e-07 2.432e-06 2.573e-06"/>
+            <geom name="f2_prox_vis" type="mesh" mesh="proximal_phalanx"
+                  pos="0 0 -0.0225" euler="0 1.5708 0" material="part"
+                  contype="0" conaffinity="0" group="2"/>
+            <geom name="f2_prox_col" type="capsule"
+                  fromto="0 0 -0.004 0 0 -0.045" size="0.0075" material="col"
+                  group="3" friction="1.0 0.01 0.001"/>
+            <!-- distal phalanx -->
+            <body name="f2_dist" pos="0 0 -0.045">
+              <joint name="f2_dist" type="hinge" axis="0 1 0" range="-0.1 1.7"/>
+              <inertial pos="0 0 -0.0175" mass="0.00822"
+                        diaginertia="2.580e-07 9.850e-07 1.059e-06"/>
+              <geom name="f2_dist_vis" type="mesh" mesh="distal_phalanx"
+                    pos="0 0 -0.0175" euler="0 1.5708 0" material="part"
+                    contype="0" conaffinity="0" group="2"/>
+              <geom name="f2_dist_col" type="capsule"
+                    fromto="0 0 -0.004 0 0 -0.035" size="0.00675" material="col"
+                    group="3" friction="1.2 0.02 0.001"/>
+              <!-- soft fingertip pad (high friction + adhesion contact patch) -->
+              <geom name="f2_pad" type="box" size="0.010 0.008 0.005"
+                    pos="-0.006 0 -0.035" mass="0.00150" material="rubber"
+                    friction="2.0 0.05 0.002" margin="0.004" gap="0.004"
+                    solref="0.01 1" solimp="0.95 0.99 0.001"/>
+              <site name="f2_tip" pos="-0.006 0 -0.035" size="0.004"/>
+            </body>
+          </body>
+        </body>
+      </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <motor name="f0_prox" joint="f0_prox" gear="1" ctrlrange="-2.5 2.5"/>
+    <motor name="f0_dist" joint="f0_dist" gear="1" ctrlrange="-2.5 2.5"/>
+    <motor name="f1_prox" joint="f1_prox" gear="1" ctrlrange="-2.5 2.5"/>
+    <motor name="f1_dist" joint="f1_dist" gear="1" ctrlrange="-2.5 2.5"/>
+    <motor name="f2_prox" joint="f2_prox" gear="1" ctrlrange="-2.5 2.5"/>
+    <motor name="f2_dist" joint="f2_dist" gear="1" ctrlrange="-2.5 2.5"/>
+    <position name="lift" joint="lift" kp="6000" kv="300" ctrlrange="-0.06 0.16" forcerange="-400 400"/>
+    <adhesion name="f0_adh" body="f0_dist" ctrlrange="0 1" gain="35"/>
+    <adhesion name="f1_adh" body="f1_dist" ctrlrange="0 1" gain="35"/>
+    <adhesion name="f2_adh" body="f2_dist" ctrlrange="0 1" gain="35"/>
+  </actuator>
+
+  <sensor>
+    <jointpos name="s_f0_prox_pos" joint="f0_prox"/>
+    <jointvel name="s_f0_prox_vel" joint="f0_prox"/>
+    <jointpos name="s_f0_dist_pos" joint="f0_dist"/>
+    <jointvel name="s_f0_dist_vel" joint="f0_dist"/>
+    <touch name="s_f0_touch" site="f0_tip"/>
+    <jointpos name="s_f1_prox_pos" joint="f1_prox"/>
+    <jointvel name="s_f1_prox_vel" joint="f1_prox"/>
+    <jointpos name="s_f1_dist_pos" joint="f1_dist"/>
+    <jointvel name="s_f1_dist_vel" joint="f1_dist"/>
+    <touch name="s_f1_touch" site="f1_tip"/>
+    <jointpos name="s_f2_prox_pos" joint="f2_prox"/>
+    <jointvel name="s_f2_prox_vel" joint="f2_prox"/>
+    <jointpos name="s_f2_dist_pos" joint="f2_dist"/>
+    <jointvel name="s_f2_dist_vel" joint="f2_dist"/>
+    <touch name="s_f2_touch" site="f2_tip"/>
+    <jointpos name="s_lift_pos" joint="lift"/>
+  </sensor>
+</mujoco>

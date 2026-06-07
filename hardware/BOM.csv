@@ -1,0 +1,15 @@
+Item,Category,Qty,Reference,Part,Specification,Vendor,Vendor_Link,Unit_Price_EUR,Line_Price_EUR,Option,Notes
+1,Actuator,6,M1-M6,Robotis Dynamixel XL330-M288-T,"5V, 0.52 Nm, TTL bus, 4096-step encoder",Robotis,https://www.robotis.us/dynamixel-xl330-m288-t/,24.90,149.40,Professional,Recommended; current control approximates joint torque
+2,Actuator,6,M1-M6,MG996R metal-gear servo,"6V, ~0.9 Nm stall, PWM",Generic/Amazon,https://www.amazon.de/dp/B07J2QU1L8,4.50,27.00,Budget,Hobby alternative; open-loop position only
+3,Compute,1,U1,Raspberry Pi 4 Model B 4GB,"BCM2711, USB, GPIO",Raspberry Pi,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/,55.00,55.00,Both,Runs raspberry_pi_node.py
+4,MCU,1,U2,Arduino Mega 2560 R3,ATmega2560 / USB serial,Arduino,https://store.arduino.cc/products/arduino-mega-2560-rev3,39.00,39.00,Both,Runs motor_control.ino
+5,Bus Interface,1,U3,Robotis U2D2,USB-to-TTL half-duplex for Dynamixel,Robotis,https://www.robotis.us/u2d2/,32.00,32.00,Professional,Only for Dynamixel option
+6,Power,1,PS1,Mean Well RS-25-5,"5V 5A regulated PSU",Mean Well,https://www.meanwell.com/productPdf.aspx?i=458,12.50,12.50,Professional,Size to servo stall current
+7,Power,1,PS2,6V 10A switching PSU,6V 10A barrel,Generic/Amazon,https://www.amazon.de/dp/B07P5W3F4N,15.90,15.90,Budget,For MG996R servos
+8,Safety,1,SW1,Emergency-stop pushbutton,"NC, 22mm, latching",Amazon,https://www.amazon.de/dp/B07CXVN6L9,8.90,8.90,Both,Wired to ESTOP_PIN (active-low)
+9,Sensor,3,FSR1-3,Interlink FSR 402,Force-sensing resistor 0.2-20N,Adafruit,https://www.adafruit.com/product/166,7.50,22.50,Both,Optional fingertip contact sensing
+10,Fasteners,1,-,M2/M2.5 screw + heat-set insert kit,"Brass inserts + screws",Amazon,https://www.amazon.de/dp/B08D6X9Q3F,13.90,13.90,Both,For mounting servos and phalanges
+11,Filament,1,-,PLA filament 1kg,1.75mm PLA,Prusa,https://www.prusa3d.com/product/prusament-pla/,24.99,24.99,Both,Palm + phalanges (rigid)
+12,Filament,1,-,TPU filament 0.5kg,1.75mm 95A TPU,Prusa,https://www.prusa3d.com/product/prusament-tpu/,29.99,29.99,Both,Fingertip pads (compliant)
+13,Wiring,1,-,Dupont jumper + JST kit,Assorted,Amazon,https://www.amazon.de/dp/B07GD2BWPY,9.90,9.90,Both,Signal + power harness
+14,PCB,1,PCB1,Custom breakout PCB,"2-layer, 50x60mm (see pcb_schematic.png)",JLCPCB,https://jlcpcb.com,2.00,2.00,Both,Optional; servo/FSR breakout + e-stop

@@ -1,0 +1,58 @@
+{
+  "method": "least-squares fit of J*qdd+B*qd+Kp*q=tau to chirp response",
+  "excitation": "linear chirp 0.5-8 Hz, amplitude 0.3 Nm, dt=0.0020 s",
+  "note": "Synthetic data generated from the MuJoCo model (no physical hardware logs available). Replace id_data/*.csv with measured logs to identify the real servos.",
+  "joints": {
+    "f0_prox": {
+      "J_kg_m2": 0.001674,
+      "B_Nms_rad": 0.042988,
+      "K_Nm_rad": 0.02012,
+      "wn_rad_s": 3.4676,
+      "zeta": 3.7037
+    },
+    "f0_dist": {
+      "J_kg_m2": 0.001844,
+      "B_Nms_rad": 0.042971,
+      "K_Nm_rad": 0.0052,
+      "wn_rad_s": 1.6792,
+      "zeta": 6.9387
+    },
+    "f1_prox": {
+      "J_kg_m2": 0.001652,
+      "B_Nms_rad": 0.043241,
+      "K_Nm_rad": 0.02154,
+      "wn_rad_s": 3.6113,
+      "zeta": 3.624
+    },
+    "f1_dist": {
+      "J_kg_m2": 0.001843,
+      "B_Nms_rad": 0.043015,
+      "K_Nm_rad": 0.00534,
+      "wn_rad_s": 1.7018,
+      "zeta": 6.8573
+    },
+    "f2_prox": {
+      "J_kg_m2": 0.001586,
+      "B_Nms_rad": 0.043555,
+      "K_Nm_rad": 0.02332,
+      "wn_rad_s": 3.8352,
+      "zeta": 3.581
+    },
+    "f2_dist": {
+      "J_kg_m2": 0.001874,
+      "B_Nms_rad": 0.042741,
+      "K_Nm_rad": 0.00403,
+      "wn_rad_s": 1.4666,
+      "zeta": 7.7755
+    }
+  },
+  "primary_joint_fit": {
+    "joint": "f0_prox",
+    "J_kg_m2": 0.00154,
+    "B_Nms_rad": 0.04166,
+    "K_Nm_rad": 0.01384,
+    "wn_rad_s": 2.998,
+    "zeta": 4.5123,
+    "R2_torque_pred": 0.8402
+  }
+}

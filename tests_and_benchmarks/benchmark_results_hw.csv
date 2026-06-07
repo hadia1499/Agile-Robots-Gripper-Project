@@ -1,0 +1,16 @@
+# PLACEHOLDER — NO PHYSICAL HARDWARE DATA
+# The physical gripper has not been built/tested, so these are TEMPLATE rows
+# with empty measurements. To populate: build per hardware/assembly_guide.md,
+# run the same 10-object protocol, and fill success/lift_dz_m/time/force from
+# the Raspberry Pi logs (/gripper/state) + an FSR or load-cell reading.
+object,shape,mass_kg,success,lift_dz_m,offcenter_m,time_to_grasp_s,peak_force_N,steady_force_N,notes
+cube_small,box,0.04,,,,,,,TODO measure
+cube_medium,box,0.05,,,,,,,TODO measure
+cube_heavy,box,0.10,,,,,,,TODO measure
+cylinder_thin,cylinder,0.05,,,,,,,TODO measure
+cylinder_std,cylinder,0.06,,,,,,,TODO measure
+cylinder_wide,cylinder,0.08,,,,,,,TODO measure
+bottle,bottle,0.05,,,,,,,TODO measure
+bottle_heavy,bottle,0.09,,,,,,,TODO measure
+sphere,sphere,0.05,,,,,,,TODO measure
+sphere_heavy,sphere,0.09,,,,,,,TODO measure
